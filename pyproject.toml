@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ssh-gate"
+version = "0.1.0"
+description = "Telegram approval gate in front of mcp-ssh-multi"
+requires-python = ">=3.11"
+dependencies = [
+  "mcp>=1.9,<2",
+  "httpx>=0.27"
+]
+
+[project.scripts]
+ssh-gate = "ssh_gate:main"
+
+[tool.setuptools]
+py-modules = ["ssh_gate"]
